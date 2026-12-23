@@ -1,0 +1,11 @@
+{
+  "run_id": "run_002_place_init",
+  "timestamp": "2026-12-19T03:00:00",
+  "git_commit": "c1a01b2",
+  "stage": "place",
+  "wns": -0.9819,
+  "tns": -32.0753,
+  "fep": 107,
+  "total_area": 145100.0,
+  "cell_count": 49500
+}

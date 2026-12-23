@@ -1,0 +1,11 @@
+{
+  "run_id": "run_004_cts_route",
+  "timestamp": "2026-12-20T15:00:00",
+  "git_commit": "d4f92e1",
+  "stage": "route",
+  "wns": -0.9213,
+  "tns": -28.2034,
+  "fep": 103,
+  "total_area": 152400.0,
+  "cell_count": 52400
+}
